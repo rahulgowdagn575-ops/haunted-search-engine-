@@ -1,0 +1,6 @@
+{
+  "name": "Vesper Search",
+  "description": "A live web search engine with an interactive 3D burning football stadium 404 experience and horror endless runner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Oswald", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@keyframes hauntedFlicker {
+  0%, 100% {
+    opacity: 0.94;
+    text-shadow: -2px 0 rgba(239, 68, 68, 0.75), 2px 0 rgba(56, 189, 248, 0.35);
+    transform: translate(0, 0);
+  }
+  14% {
+    opacity: 0.38;
+    text-shadow: -5px 1px rgba(239, 68, 68, 0.95), 4px -1px rgba(251, 146, 60, 0.6);
+    transform: translate(-2px, 1px) skewX(-2deg);
+  }
+  26% {
+    opacity: 0.96;
+    transform: translate(0, 0) skewX(0deg);
+  }
+  44% {
+    opacity: 0.58;
+    text-shadow: 4px 0 rgba(220, 38, 38, 0.9), -3px 0 rgba(16, 185, 129, 0.4);
+    transform: translate(2px, -1px) skewX(1.5deg);
+  }
+  65% {
+    opacity: 0.9;
+    transform: translate(0, 0);
+  }
+  81% {
+    opacity: 0.48;
+    transform: translate(-1px, 2px);
+  }
+}
+
+@keyframes scanlineSweep {
+  0% { transform: translateY(-120%); }
+  100% { transform: translateY(110vh); }
+}
+
+@keyframes horrorJolt {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  15% { transform: translate(-6px, 4px) scale(1.02); }
+  30% { transform: translate(7px, -5px) scale(1.03); }
+  45% { transform: translate(-5px, -3px) scale(1.01); }
+  60% { transform: translate(4px, 5px) scale(1.02); }
+  75% { transform: translate(-3px, 2px) scale(1.01); }
+}
+
+@keyframes heartbeatVignette {
+  0%, 100% { opacity: 0.65; transform: scale(1); }
+  14% { opacity: 0.95; transform: scale(1.03); }
+  28% { opacity: 0.72; transform: scale(1); }
+  42% { opacity: 0.98; transform: scale(1.04); }
+  70% { opacity: 0.65; transform: scale(1); }
+}
+
+.haunted-flicker {
+  animation: hauntedFlicker 0.9s infinite;
+}
+
+.scanline-sweep {
+  animation: scanlineSweep 1.15s linear infinite;
+}
+
+.horror-jolt {
+  animation: horrorJolt 0.36s ease-out;
+}
+
+.heartbeat-vignette {
+  animation: heartbeatVignette 1.35s ease-in-out infinite;
+}
