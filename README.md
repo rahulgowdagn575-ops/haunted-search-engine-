@@ -1,33 +1,5 @@
 Vesper Search
 A haunted-themed live web search engine where any broken, malformed, or unreachable URL—or failed search query—routes directly onto an interactive 3D burning football colosseum (4 - 4) instead of showing a traditional error page.
-Features
-Haunted Search Home (SearchHome): Realistic abandoned stadium backdrop with mist apparitions, cobweb overlays, continuous Web Audio horror ambience (with mute toggle), live web search grounded via Gemini, and a direct Enter the Ground portal.
-Direct-to-Ground 404 Routing: Entering malformed URLs, unknown local or hash routes, parked/soft-404 destinations, unreachable domains, or encountering a failed /api/search response routes straight into the 3D burning stadium with no error screen.
-3D Burning Football Stadium (Stadium404Scene):
-Striker #1 in weathered white kit standing over the football at center pitch.
-Glowing MY TEAM | DEMON FC (4 - 4) marquee scoreboard, cheering skeleton crowd in Gothic stone arches, horned Demon FC defenders and towering Demon goalkeeper, perimeter flames, flying bats, storm lightning, and silver-blue moon.
-Three kickable goal directions with glowing pitch arrows and projected direction cards:
-Left (1 / A / ←): Crypt Run (3D haunted endless runner)
-Center (2 / W / ↑): Back to Home Page
-Right (3 / D / →): Inferno Run (3D haunted endless runner)
-3D Haunted Endless Runner (HorrorRunnerGame):
-Three-lane Temple Run–inspired escape as striker #1 pursued by a towering Demon Overlord.
-Dodge horned Demon guards, jump crossed-bone barricades and skull-lined flaming crypt pits, slide under swinging bone scythes, collect cursed souls, and return to the home page on capture.
-Procedural Cinematic Horror Audio (horrorAudio.ts): Real-time Web Audio synthesizer generating wind howls, spectral moans, storm thunder, fire crackle, bat chirps, heartbeat pulses, and kick/goal effects.
-Tech Stack
-Frontend: React 19, TypeScript, Vite, Tailwind CSS v4, Three.js, Lucide React, Motion
-Backend: Express (server.ts) with @google/genai (gemini-4-hydrogen + Google Search grounding) and server-side URL reachability/soft-404 inspection
-Getting Started
-Prerequisites
-Node.js 22+
-A Gemini API key (GEMINI_API_KEY) for live /api/search results (optional if only exploring the 3D 404 ground and runner; failed searches automatically route to the burning stadium)
-Installation
-Bash
-npm install
-Environment Variables
-Create a .env file from .env.example:
-Env
-GEMINI_API_KEY="your-gemini-api-key"
 APP_URL="http://localhost:3000"
 Run in Development
 Bash
